@@ -1,0 +1,42 @@
+# --- gh-sync generated ---
+# Dependencies
+node_modules/
+.vite/
+.vite-temp/
+
+# Build outputs
+dist/
+build/
+out/
+release/
+*.exe
+*.dll
+*.pdb
+*.zip
+win-unpacked/
+
+# Rust / Tauri
+target/
+src-tauri/target/
+gen/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+
+# Env / secrets
+.env
+.env.*
+
+# Editor / OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
